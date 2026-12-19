@@ -1,0 +1,6 @@
+# Wokwi project library list
+# Copy this file into your Wokwi project (Library Manager tab / libraries.txt).
+# NOTE: This only resolves after "DeneyapKart Compat" is accepted into the
+# Arduino Library Manager (arduino/library-registry). See README.md.
+
+DeneyapKart Compat
